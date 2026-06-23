@@ -25,7 +25,7 @@ A documented journey through the **OverTheWire Bandit Wargame**, focused on buil
 | Level        | Status |
 | ------------ | ------ |
 | Bandit 0 → 1 | ✅      |
-| Bandit 1 → 2 | ⏳      |
+| Bandit 1 → 2 | ✅      |
 | Bandit 2 → 3 | ⏳      |
 
 ## 📂 Repository Structure
