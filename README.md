@@ -29,6 +29,7 @@ A documented journey through the **OverTheWire Bandit Wargame**, focused on buil
 | Bandit 2 → 3 | ✅      |
 | Bandit 3 → 4 | ✅      |
 | Bandit 4 → 5 | ✅      |
+| Bandit 5 → 6 | ✅      |
 | Bandit 5 → 6 | ⏳      |
 
 ## 📂 Repository Structure
